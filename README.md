@@ -31,3 +31,12 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 - [Portfolio officiel de HONTONNOU Trésor](https://tresor-hontonnou-portfolio-six.vercel.app/)
 - [HONTAVYR — site officiel et catalogue de projets](https://hontavyr.vercel.app/projects)
 - [HONTAVYR — organisation GitHub](https://github.com/Nexus-tech-01)
+
+## Project identity / Identité du projet
+
+**THE BIG DIPPER** — Dépôt de déploiement du bot WhatsApp multisession The Big Dipper.
+
+**English:** Deployment repository for The Big Dipper multi-session WhatsApp bot.
+
+Public project reference: [THE BIG DIPPER on GitHub](https://github.com/Tresor562/THE_BIG_DIPPER).
+Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
